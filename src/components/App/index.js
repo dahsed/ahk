@@ -3,7 +3,7 @@ import styled from 'styled-components';
 import { connect } from 'react-redux';
 import Board from '../Board';
 import HeaderMenu from '../HeaderMenu';
-import { authWithGitHub, redirectToGitHub } from '../../actions';
+import { authWithGitHub, redirectToGitHub } from '../../actions/auth.js';
 import LoginModal from '../LoginModal';
 
 const Wrapper = styled.div`
