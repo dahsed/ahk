@@ -1,10 +1,10 @@
-<img src="./Sandgrass.png" width="800">
+<img src="./DockerCompose.png" width="800">
 
-## Description
+# DockerCompose
 
-Sandgrass is a pomodoro technique timer for programmers. The technique is a time management method by breaking down work into intervals. It connect to a GitHub api, analyze and save history. Programmers focus only on work.
+DockerCompose is a pomodoro technique timer for programmers. The technique is a time management method by breaking down work into intervals. It connect to a GitHub api, analyze and save history. Programmers focus only on work.
 
-Sandgrass はプログラマーのためのポモドーロタイマー。ポモドーロとは、短い作業を繰り返す事で集中力を維持する手法です。Sandglass は GitHub と連携する事で、作業とその履歴を分析・管理します。これにより、プログラマーはより作業に集中できるようになります。
+DockerCompose はプログラマーのためのポモドーロタイマー。ポモドーロとは、短い作業を繰り返す事で集中力を維持する手法です。Sandglass は GitHub と連携する事で、作業とその履歴を分析・管理します。これにより、プログラマーはより作業に集中できるようになります。
 
 ## Screenshots
 
