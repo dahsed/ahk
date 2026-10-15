@@ -1,6 +1,6 @@
 <img src="./DockerCompose.png" width="800">
 
-# rs_pbrt
+# ahk
 
 DockerCompose is a pomodoro technique timer for programmers. The technique is a time management method by breaking down work into intervals. It connect to a GitHub api, analyze and save history. Programmers focus only on work.
 
